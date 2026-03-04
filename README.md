@@ -88,13 +88,15 @@ app/
 
 ## ⚡ Import into Your Project
 
-### Option 1 — One command (recommended)
+### Option 1 — Ask Claude Code to install it (recommended)
 
-```bash
-claude /import https://github.com/willblack2006/shopify-headless-skill
+Open Claude Code in your project directory and say:
+
+```
+Install the skill from https://github.com/willblack2006/shopify-headless-skill
 ```
 
-Claude Code reads `SKILL.md`, `CONVENTIONS.md`, and `PROMPTS.md` and applies them immediately to your project.
+Claude Code will clone the repo, copy the skill files into your project, and wire them up automatically.
 
 ### Option 2 — Manual import
 
@@ -165,9 +167,10 @@ SHOPIFY_REVALIDATION_SECRET=<random 32+ character string>
 
 ### Step 4 — Import the skill and build
 
-```bash
-# From your project directory
-claude /import https://github.com/willblack2006/shopify-headless-skill
+Open Claude Code in your project directory and say:
+
+```
+Install the skill from https://github.com/willblack2006/shopify-headless-skill
 ```
 
 Then prompt Claude:
